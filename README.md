@@ -9,6 +9,7 @@ AI Engineer at Solvigo, Stockholm. I build AI systems that hold up in real opera
 - Currently studying for an MSc in Data Science (Decision Analysis and Statistics) at Stockholm University
 - Previously Product Manager & Data Science Intern at HypeOn AI, San Francisco (remote)
 - Grew up around my family's freight business, so I like building AI for messy, document-heavy operations, where every output has to be checkable
+- Outside work I love gaming, and I build my own games in Unity, with 3D characters made in Blender
 
 **Selected work**
 
