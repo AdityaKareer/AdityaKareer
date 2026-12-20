@@ -1,15 +1,17 @@
-👋 Hi, I'm Aditya Kareer, an AI Engineer based in Stockholm
+## Aditya Kareer
 
-🤖 Building production agentic systems at Solvigo for Nordic enterprises in automotive, financial services, and media
+AI Engineer at Solvigo, Stockholm. I build AI systems that hold up in real operations: agents, retrieval and the software around them, from discovery with users to production.
 
-🛠️ Full-stack: Python, FastAPI, React, GCP
+- Currently studying for an MSc in Data Science (Decision Analysis and Statistics) at Stockholm University
+- Previously Product Lead & AI Engineer (intern) at HypeOn AI, San Francisco (remote)
+- Grew up around my family's freight business, so I like building AI for messy, document-heavy operations, where every output has to be checkable
 
-🎓 MSc Data Science (Statistics & Decision Analysis) at Stockholm University, writing my thesis in decision analysis
+**Selected work**
 
-📦 Product-minded engineer: previously AI Engineer & Product Lead at HypeOn AI (San Francisco, remote), and I like owning a problem from discovery to shipped outcome
+- [SecurityPro](https://github.com/AdityaKareer/Securitypro): security assessment dashboard with parallel Nmap and Nikto scans and PDF reports
+- [Centralized Rehab Portal](https://github.com/AdityaKareer/SIHmain): admin dashboard built for Smart India Hackathon 2023
+- [Medical Tourism Platform](https://github.com/AdityaKareer/Medical-Tourism): hospital discovery and appointment booking (Express, MongoDB, React)
 
-🚚 Grew up around a freight & logistics business, so I also build AI for messy real-world operations, like automating dangerous goods paperwork
+**Stack:** Python, TypeScript, FastAPI, React, Next.js, PostgreSQL, Docker, GCP · Claude API, Gemini, Vertex AI, RAG, MCP
 
-🤝 Open to collaborations on AI products, agentic systems, and data-driven platforms
-
-📫 Adityakareer01@gmail.com
+**Contact:** [adityakareer01@gmail.com](mailto:adityakareer01@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aditya-kareer-a88397159) · [Website](https://portfolio-adityakareers-projects.vercel.app)
